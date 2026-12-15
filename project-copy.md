@@ -9,4 +9,4 @@
 - [Strategic Threat Intelligence Weekly, Issue 01](newsletter-01.md) turns two findings into a short operating agenda.
 - [Evidence and methodology](methodology.md) explains how claims were verified and qualified.
 
-**Portfolio note.** Developed from the perspective of telecommunications operations, SOC triage and business risk. Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author review pending. No employer endorsement.
+**Portfolio note.** Developed from the perspective of telecommunications operations, SOC triage and business risk. Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.

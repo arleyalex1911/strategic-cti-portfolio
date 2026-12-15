@@ -13,4 +13,4 @@ Pick one critical network device this week. Can your team show who last changed 
 
 **Watch next.** A new government advisory confirming the same management-platform pattern would broaden the telecom evidence base. A sustained decline in public ransomware claims accompanied by a decline in independent incident reporting would weaken the first-half 2027 outlook.
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author review pending. No employer endorsement.
+Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.

@@ -7,7 +7,7 @@
 3. Preserve source-specific language for observed behavior. Distinguish the past observation, likelihood of a future outcome, and confidence in the inference. Identify plausible alternatives and what evidence would change the judgment.
 4. Record a disposition and evidence locator in the [claim register](source-register.md). Unsupported rankings, numerical estimates, and generalizations require qualification or omission. Maintain separate identifiers for sources and claims.
 5. Translate judgments into decisions and assign a timeframe and evidence for each proposed action. Review on material advisories, comparable source updates, internal telemetry findings or exercises.
-6. Author review checks attribution, denominators, publication dates, disclosure and permission before external use. Keep this edition labeled pending until the author signs off.
+6. Author review checks attribution, denominators, publication dates, disclosure and permission before external use. Record author approval before release.
 
 | Term | How it is used |
 | --- | --- |
@@ -19,6 +19,6 @@
 
 Confidence is qualitative and describes evidence and reasoning. It is distinct from likelihood. A statement about what a publisher counted can have high confidence even when the count is a poor estimate of actual incidence.
 
-**Provenance.** The supplied telecom Word draft and ransomware PDF were reopened and reviewed. The earlier telecommunications PDF was unavailable for file-to-file comparison. The documents contain historical public evidence, analysis and proposed measures. The portfolio contains no operator telemetry or demonstrated control tests.
+**Provenance.** The author identified the earlier telecommunications Word assessment as the reference version. That document and the supplied ransomware PDF were reopened and reviewed. The documents contain historical public evidence, analysis and proposed measures. The portfolio contains no operator telemetry or demonstrated control tests.
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author review pending. No employer endorsement.
+Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.

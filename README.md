@@ -1,6 +1,6 @@
 # Strategic Cyber Threat Intelligence Portfolio
 
-**Arley Alexandre · December 2026 · Author review pending**
+**Arley Alexandre · December 2026 · Author approved**
 
 | Read | Purpose |
 | --- | --- |
@@ -12,6 +12,6 @@
 | [MITRE ATT&CK mapping](attack-mapping.md) | Selected source-backed behaviors and defensive validation |
 | [Website copy](project-copy.md) | Project card and project page draft |
 
-PDF editions are available for the [telecom assessment](Telecommunications-2027-Outlook.pdf), [ransomware brief](Ransomware-Executive-Briefing-Dec-2026.pdf) and [newsletter](Strategic-Threat-Intelligence-Weekly-01.pdf). The Word editions, interview guide and Excel workbook are supplied separately. The source drafts and private interview guide are outside this repository archive. This edition was prepared from the supplied telecommunications Word draft and ransomware PDF. The earlier telecommunications PDF remains unavailable for cross-checking.
+PDF editions are available for the [telecom assessment](Telecommunications-2027-Outlook.pdf), [ransomware brief](Ransomware-Executive-Briefing-Dec-2026.pdf) and [newsletter](Strategic-Threat-Intelligence-Weekly-01.pdf). The Word editions, interview guide and Excel workbook are supplied separately. The source drafts and private interview guide are outside this repository archive. This edition was prepared from the earlier telecommunications Word assessment identified by the author and the supplied ransomware PDF.
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author review pending. No employer endorsement.
+Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.

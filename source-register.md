@@ -6,9 +6,8 @@ Public sources were checked on 14 December 2026. The claim dispositions refer to
 
 | Input | File | Review status | SHA-256 |
 | --- | --- | --- | --- |
-| I1 | Telecommunications Threat Intelligence Assessment - 2027 Outlook (Word).docx | Received and reviewed | dd992f961c2839e2b28f5057c1cb348b9f6ee6db0de0eb03d96aab25a3e93ec5 |
+| I1 | Telecommunications Threat Intelligence Assessment - 2027 Outlook (Word).docx | Author-confirmed reference version, reviewed | dd992f961c2839e2b28f5057c1cb348b9f6ee6db0de0eb03d96aab25a3e93ec5 |
 | I2 | Ransomware and Cybercrime Trends - Executive Briefing.pdf | Received and reviewed | 80bff5f20aeed63ad019b888891d6086454e1f8842fa8d10d0a4e8bd842074a4 |
-| I3 | Earlier telecommunications Perplexity PDF | Unavailable for comparison |  |
 
 ## Public sources
 
@@ -46,7 +45,7 @@ Public sources were checked on 14 December 2026. The claim dispositions refer to
 | T08 | Telecom judgment 5 | FCC reversal and voluntary model | S8 | Qualified | High for order | Verified a specific rescission and withdrawal. Removed sector-wide compliance and predicted effectiveness claims. |
 | T09 | Telecom §4 ATT&CK table | Provider pivot and persistence labels | S2, S17 | Corrected | High for retained mappings | T1199 is Initial Access for downstream victim. Selected T1136.001 for local account creation. Omitted broad ACL, port and SSH grouping. |
 | T10 | Telecom §5 and §7 | Business impacts and recommendations | S1, S2, S3, S5 | Retained as analysis | Moderate | No measured costs or tested control claims. Proposed operational measures and named evidence. |
-| R01 | Ransomware judgment 1 | Record volume and H1 persistence | S10, S11, S12 | Qualified | Moderate for forecast | Record within vendor series only. Forecast assumes continuing elevated claims, not verified incidents. |
+| R01 | Ransomware judgment 1 | Record volume and H1 persistence | S10, S11, S12 | Qualified | Moderate for forecast | Record within vendor series only. Forecast is limited to elevated public leak-site claims through June 2027. Actual incident volume remains uncertain. |
 | R02 | Ransomware judgment 2 | Top ten share 71% to 49% | S10 | Verified with scope | High for reported data | Q1 to Q3 in Check Point’s series. Brands and victim postings can be ambiguous. |
 | R03 | Ransomware judgment 3 | Data theft matters more than encryption | S13, S15 | Qualified | High for existence of both pathways | Removed universal ranking. Retained data exposure as a required response branch. |
 | R04 | Ransomware judgment 4 | Credentials and edge likeliest sector-wide entry | S14 | Qualified | High for advisory cases | SafePay cases support access priorities. Removed ecosystem ranking. |
@@ -54,4 +53,4 @@ Public sources were checked on 14 December 2026. The claim dispositions refer to
 | R06 | Ransomware limits | Travelers 2,882 vs Check Point 2,830 | S10, S11 | Verified with scope | High for reported data | Kept each value with its tracker. No average or combined total. |
 | R07 | Ransomware source list | Unspecified Ransomnews 2026 tracker | — | Omitted | Unrated | No URL, dated snapshot, or unique claim attributable from supplied PDF. |
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author review pending. No employer endorsement.
+Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
