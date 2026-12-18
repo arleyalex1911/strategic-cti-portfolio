@@ -1,25 +1,29 @@
-# Intelligence methodology and confidence framework
+# How I assess a threat claim
 
-**Intelligence requirements.** Assess how nation-state espionage could affect U.S. telecom providers during 2027 and what management actions the evidence supports. Brief decision makers on ransomware preparedness in December 2026 and the near-term preparedness priorities.
+I start with the decision a reader needs to make. For the telecom outlook, that meant choosing what to verify first. For the ransomware brief, it meant deciding what a recovery exercise should cover.
 
-1. Define the claim, population, reporting window and unit of analysis. Identify which parts depend on an inference.
-2. Find the original publisher or an official copy. Compare the relevant passage with the proposed sentence. Treat reporting that repeats a joint release or tracks the same leak sites as potentially dependent.
-3. Preserve source-specific language for observed behavior. Distinguish the past observation, likelihood of a future outcome, and confidence in the inference. Identify plausible alternatives and what evidence would change the judgment.
-4. Record a disposition and evidence locator in the [claim register](source-register.md). Unsupported rankings, numerical estimates, and generalizations require qualification or omission. Maintain separate identifiers for sources and claims.
-5. Translate judgments into decisions and assign a timeframe and evidence for each proposed action. Review on material advisories, comparable source updates, internal telemetry findings or exercises.
+## How far does the evidence go?
 
-| Term | How it is used |
+I work through three questions before using a claim in a briefing.
+
+1. **Who observed it?** I trace the claim to the investigating agency or research team. Several articles repeating one advisory still give me one investigation.
+2. **What did they count?** I check the time period, population and unit. In the [ransomware comparison](project-copy.md), two vendors counted public listings that could overlap.
+3. **What am I adding?** I separate the source’s observation from my interpretation. The FBI documented collection of telecom data. Prioritizing independent change logs is my recommendation.
+
+## Likelihood and confidence
+
+I use *likely* when the evidence favors an outcome within the stated period. *Plausible* means I can describe a credible way it could happen but have less evidence about whether it will.
+
+Confidence describes how much support I have for the judgment.
+
+| Confidence | Example from this portfolio |
 | --- | --- |
-| Likely | The evidence favors occurrence within the stated horizon. |
-| Plausible | Credible pathway with material uncertainty about occurrence. |
-| High confidence | Direct authoritative observation or convergent credible evidence for the scoped statement, with small gaps. |
-| Moderate confidence | Credible evidence with meaningful limits on coverage, independence, or transfer to the forecast. |
-| Low confidence | Material gaps, fragile assumptions or sparse direct observations. |
+| High | I can trace a specific quarterly count to the publisher’s report. |
+| Moderate | I expect continued targeting of telecom infrastructure, with limited visibility into changes carriers have made. |
+| Low | I have little basis for predicting a specific disruption in 2027 from past access alone. |
 
-Confidence is qualitative and describes evidence and reasoning. It is distinct from likelihood. A statement about what a publisher counted can have high confidence even when the count is a poor estimate of actual incidence.
+## A judgment I narrowed
 
----
+In reviewing the telecom material, I separated the evidence for Salt Typhoon’s data collection from the government assessment of Volt Typhoon’s intent. Combining those accounts would overstate the evidence for a future outage. I kept disruption as a scenario for an exercise and made espionage the main concern.
 
-[Portfolio](README.md) · [Review the sources](source-register.md)
-
-*Independent public-source analysis. AI assisted with research, drafting and formatting.*
+[Read the assessment](telecommunications.md) · [Review decisions T02, T03 and T06](source-register.md#claim-decisions) · [Portfolio](README.md)

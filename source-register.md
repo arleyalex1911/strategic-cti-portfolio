@@ -1,6 +1,6 @@
 # Source and claim verification register
 
-Evidence review dated 14 December 2026. Source IDs identify the publications cited in the reports. The [claim decisions](#claim-decisions) explain the scope and confidence of each judgment. T denotes telecom and R denotes ransomware.
+December 14, 2026 · This register covers the original PDF editions and the revised web reports. Some entries document claims I narrowed or left out. Use [claim decisions](#claim-decisions) to trace telecom judgments (T) and ransomware judgments (R) to their numbered sources (S).
 
 ## Public sources
 
@@ -10,13 +10,13 @@ Evidence review dated 14 December 2026. Source IDs identify the publications cit
 | S2 | [AA25-239A global espionage advisory](https://www.cisa.gov/sites/default/files/2025-08/CSA_COUNTERING_CHINA_STATE_ACTORS_COMPROMISE_OF_NETWORKS.pdf) | Initial Access and Appendix A Tables 10, 12 | Joint agency advisory, Sep 2025 rev. 1.1 | Known weaknesses, trusted relationships, local account creation | Selected investigations, not prevalence | 2026-12-14 |
 | S3 | [Joint StopRansomware Guide](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf) | Part 1, p. 5 | Joint agency guidance | Offline encrypted backups and restore tests | Control effectiveness requires local validation | 2026-12-14 |
 | S4 | [2025 FBI IC3 Annual Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) | pp. 14, 25 | Agency complaint data | 3,611 ransomware complaints and reported losses above $32M | Voluntary and incomplete reporting | 2026-12-14 |
-| S5 | [AA24-038A Volt Typhoon](https://media.defense.gov/2024/Feb/07/2003389935/-1/-1/0/CSA-PRC-COMPROMISE-US-CRITICAL-INFRASTRUCTURE.PDF) | Summary and victim overview, pp. 2–6 | Joint agency advisory, Feb 2024 | Agency assessment of pre-positioning and multiyear access in some cases | Historical access, future disruption uncertain | 2026-12-14 |
+| S5 | [AA24-038A Volt Typhoon](https://www.cyber.gov.au/advisory/prc-state-sponsored-actors-compromise-and-maintain-persistent-access-to-us-critical-infrastructure) | Summary and victim overview | Joint agency advisory, Feb 2024 | Agency assessment of pre-positioning and multiyear access in some cases | Historical access, future disruption uncertain | 2026-12-14 |
 | S6 | [Lumen Black Lotus Labs Silent Train](https://www.lumen.com/blog/en-us/silent-train-volt-typhoon-operational-framework) | Key findings and victimology | Primary vendor research, Oct 2026 | Four confirmed and one likely zero-day campaigns as reported by Lumen | Single vendor view, no telecom denominator | 2026-12-14 |
 | S7 | [FBI Salt Typhoon alert](https://www.fbi.gov/investigate/cyber/alerts/2025/fbi-seeking-tips-about-prc-targeting-of-us-telecommunications) | Opening description | Agency investigation notice | Call data logs and limited private communications stolen | Historic scope only | 2026-12-14 |
 | S8 | [FCC 25-81 Order on Reconsideration](https://docs.fcc.gov/public/attachments/FCC-25-81A1.pdf) | Introduction and ordering clauses | Official agency order, Nov 2025 | Rescission and withdrawal of the cited ruling and proposal | Does not establish all applicable obligations or effects | 2026-12-14 |
 | S9 | [Senator Cantwell letter to Senator Cruz](https://www.commerce.senate.gov/wp-content/uploads/media/doc/26.02.03%20Cantwell%20to%20Cruz.pdf) | p. 1 | Official correspondence, Feb 2026 | Oversight hearing request | Request only | 2026-12-14 |
 | S10 | [Check Point State of Ransomware Q3 2026](https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/) | Key observed findings | Primary vendor count | 2,830 Q3 postings, top ten share 71% Q1 and 49% Q3 | Claims and collection bias | 2026-12-14 |
-| S11 | [Travelers Q3 2026 Cyber Threat Report](https://www.travelers.com/cyber-knowledge/cyber-threat-reports/q3-2026-cyber-threat-report.pdf) | p. 4, Activity reaches a new high | Primary insurer research | 2,882 Q3 postings, series high | Potential overlap with S10 and S12 | 2026-12-14 |
+| S11 | [Travelers Q3 2026 Cyber Threat Report](https://www.travelers.com/cyber-knowledge/cyber-threat-reports/q3-2026-cyber-threat-report.pdf) | p. 4, Activity reaches a new high | Primary insurer research | 2,882 victims posted in Q3, series high | Potential overlap with S10 and S12 | 2026-12-14 |
 | S12 | [Flashpoint 2026 Year-End Analysis](https://flashpoint.io/blog/the-cyber-threat-landscape-2026-year-end-analysis/) | Ransomware Victim Claims Rise 41% Year Over Year | Primary vendor count | 11,894 public claims through Nov 30, 41% increase vs same 2025 period | Partial year and claimed victims | 2026-12-14 |
 | S13 | [AA26-222A Gunra](https://www.ic3.gov/CSA/2026/260810.pdf) | p. 2, Executive Summary and technical details | Joint agency advisory, Aug 2026 | Encryption and threats to publish stolen data | Group-specific evidence | 2026-12-14 |
 | S14 | [AA26-293A SafePay](https://www.ic3.gov/CSA/2026/261020.pdf) | Technical Details and ATT&CK tables | Joint agency advisory, Oct 2026 | Credential and edge exposure, encryption and recovery interference | Group-specific evidence | 2026-12-14 |
@@ -48,5 +48,3 @@ Evidence review dated 14 December 2026. Source IDs identify the publications cit
 ---
 
 [Portfolio](README.md) · [Explore the ATT&CK mapping](attack-mapping.md)
-
-*Independent public-source analysis. AI assisted with research, drafting and formatting.*

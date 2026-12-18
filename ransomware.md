@@ -1,26 +1,21 @@
-# Ransomware and Cybercrime Trends
-Executive briefing  |  December 2026  |  Arley Alexandre
+# Ransomware preparedness · Executive brief
 
-## Prepare for stolen data as well as downtime
+Arley Alexandre · December 2026
 
-A ransomware incident can leave a business with two problems. Systems may be unusable, and attackers may threaten to release stolen information. Restoring a system can bring the service back. A separate response is needed for exposed data. Fund a review of remote access and test both responses in the same exercise.
+**Decision requested** — Approve a joint recovery and data exposure exercise for one critical service within 30 days. Have the service owner, security team and privacy lead participate.
 
-**Public ransomware leak-site claims are likely to remain elevated through June 2027 · Moderate confidence.** Check Point tracked 2,830 Q3 leak-site victim claims, a series high, and the top ten groups’ share fell from 71% in Q1 to 49% in Q3. Travelers counted 2,882 Q3 postings. Flashpoint tracked 11,894 publicly claimed victims through November 30, 41% above the comparable 2025 window. These trackers count what attackers post. They can count some of the same victims and miss incidents that never appear publicly. [S10–S12]
+## Why run the exercise now?
 
-**Prepare for data theft and disruption · High confidence in the documented pathways.** The Gunra advisory describes double extortion. Investigators found that SafePay used stolen or guessed login details and took advantage of weaknesses in systems that provide remote access. Zscaler reports a shift toward data theft in its own research. These sources support control priorities without establishing a universal ranking of access methods or extortion types. [S13–S15]
+A team can restore a service and still have no answer when a customer asks whether someone took their data. The [Gunra advisory](https://www.ic3.gov/CSA/2026/260810.pdf) documents the use of both encryption and threats to release stolen information. The [SafePay advisory](https://www.ic3.gov/CSA/2026/261020.pdf) also gives security teams a reason to review remote access and credentials before the exercise.
 
-**Payment is an unreliable planning assumption.** In the 2026 DBIR dataset, ransomware appeared in 48% of breaches. Its 2025 nonpayment series reports 69% (n=400), and the report gives a median paid ransom of $139,875. These figures describe the DBIR sample. They leave total incident cost and any organization’s expected payment unresolved. [S16]
+I assess that public ransomware claims are likely to remain elevated through June 2027, with **moderate confidence**. [Flashpoint](https://flashpoint.io/blog/the-cyber-threat-landscape-2026-year-end-analysis/) recorded a 41% increase in publicly claimed victims through November 2026 compared with the same period in 2025. A change in what attackers publish could affect that trend. [My comparison of two quarterly reports](project-copy.md) explains why I kept their totals separate.
 
-## Actions for the next 30 days
+## What the exercise should establish
 
-- **Security and IT.** Verify exposure and patching for VPNs and firewalls, strengthen phishing-resistant MFA for privileged and remote access, and review exceptions with named owners.
-- **Resilience and privacy.** Restore a critical service from a protected copy and exercise a separate branch for credible data exposure. Record time to verified service, evidence preservation and who owns notification decisions. [S3]
-- **Intelligence.** Track one consistent leak-site series over time. Revisit the outlook if sustained declines are corroborated by independent incident reporting.
+1. **Can we restore service?** IT restores a protected copy in an isolated environment. The service owner confirms that a customer transaction works and records elapsed time against the recovery objective. [Recovery guidance](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf)
+2. **Can we establish what happened to the data?** Give the team a simulated extortion demand after the restore. Security identifies which access records are available. The privacy lead records what remains unknown and who owns the notification decision.
+3. **What needs funding?** Bring the largest recovery delay and the most consequential evidence gap to the next risk review. Assign an owner and due date to each.
 
-**Sources** · [Check Point](https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/) · [Travelers p. 4](https://www.travelers.com/cyber-knowledge/cyber-threat-reports/q3-2026-cyber-threat-report.pdf#page=4) · [Flashpoint](https://flashpoint.io/blog/the-cyber-threat-landscape-2026-year-end-analysis/) · [Gunra](https://www.ic3.gov/CSA/2026/260810.pdf) · [SafePay](https://www.ic3.gov/CSA/2026/261020.pdf) · [Zscaler](https://ir.zscaler.com/news-releases/news-release-details/new-zscaler-report-reveals-ai-assisted-attackers-move-massive) · [DBIR](https://www.verizon.com/business/resources/T1c0/reports/2026-dbir-data-breach-investigations-report.pdf) · [Recovery guidance](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5)
+A sustained fall in claims alongside a decline in independent incident reports would lower my forecast. A failed restore exercise would still warrant action regardless of the sector trend.
 
----
-
-[Portfolio](README.md) · [Next · 2027 telecom assessment](telecommunications.md)
-
-*Independent public-source analysis. AI assisted with research, drafting and formatting.*
+[Portfolio](README.md) · [Source register](source-register.md)

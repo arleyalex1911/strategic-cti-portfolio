@@ -1,40 +1,40 @@
 # Arley Alexandre · Strategic Cyber Threat Intelligence
 
-I use public reporting to help security leaders decide where to invest, what to test and when to reassess a threat. This collection covers ransomware preparedness and espionage risk for U.S. telecommunications providers.
+I’m a cybersecurity analyst with an M.S. in Cybersecurity. My focus is how threats to network access affect the services people rely on. In these independent projects, I use public reporting to assess risk and identify what a security team could check next.
 
-**[Executive Brief](Ransomware-Executive-Briefing-Dec-2026.pdf) · [2027 Telecom Threat Assessment](telecommunications.md) · [Weekly Intelligence Update](newsletter-01.md)**
+**[Executive Brief](ransomware.md) · [2027 Telecom Threat Assessment](telecommunications.md) · [Weekly Intelligence Update](newsletter-01.md)**
 
 ## Featured Intelligence Products
 
-### 01 · What should executives fund this month?
+### [Espionage risks for U.S. telecom providers](telecommunications.md)
 
-**[Ransomware and data extortion](ransomware.md)** · Executive brief · [PDF](Ransomware-Executive-Briefing-Dec-2026.pdf)
+A carrier can keep calls connected while someone collects call records. That’s why my 2027 assessment starts with a question about visibility. Could the team reconstruct a sensitive network change if it couldn’t trust the device’s own logs?
 
-Two trackers reported different totals for the same quarter. I kept their counts separate and focused the recommendation on a decision that holds under either estimate. Fund an exercise that tests both service recovery and the response to stolen data.
+I explain why I give espionage more weight than a disruptive outage, then lay out a 90-day plan for network operations and security teams.
 
-### 02 · Where should a telecom provider focus its first 90 days?
+### [Ransomware preparedness](ransomware.md)
 
-**[Espionage risks for U.S. carriers](telecommunications.md)** · Strategic assessment · [PDF](Telecommunications-2027-Outlook.pdf)
+Two trackers counted 2,830 and 2,882 victims on ransomware leak sites in the same quarter. I looked at what each tracker counted and where the numbers stop being useful. I recommend testing whether responders can determine what data was taken even after they restore service.
 
-A carrier can keep calls flowing while an intruder collects sensitive information. I assessed espionage as the primary concern for 2027 and weighed a less certain disruption scenario. The assessment gives network leaders a phased plan to verify privileged access, investigate partner connections and test recovery.
+[See how I compared the counts](project-copy.md)
 
-### 03 · What can operations teams verify this week?
+### [Weekly intelligence update](newsletter-01.md)
 
-**[Strategic Threat Intelligence Weekly · Issue 01](newsletter-01.md)** · Operational update · [PDF](Strategic-Threat-Intelligence-Weekly-01.pdf)
+A sample note for an operations meeting. It turns the longer assessments into two specific requests for evidence, with a follow-up if the team finds a gap.
 
-I translated both assessments into two requests for the next operating review. Show who approved the last critical device change. Demonstrate how long it takes to restore one customer-facing service.
+## Analysis notes
 
-## How I evaluate evidence
+[How I assess confidence](methodology.md) · [Sources and claim decisions](source-register.md) · [MITRE ATT&CK mapping](attack-mapping.md)
 
-| Analytical question | Work sample |
-| --- | --- |
-| What can conflicting counts tell us? | [Worked example comparing two ransomware trackers](project-copy.md) |
-| How strong is the evidence behind a forecast? | [Likelihood and confidence framework](methodology.md) |
-| Which claims did I qualify or exclude? | [Source register and claim decisions](source-register.md#claim-decisions) |
-| How can defenders test reported behavior? | [MITRE ATT&CK mapping and validation checks](attack-mapping.md) |
+<details>
+<summary>Original December 2026 PDF editions</summary>
 
-For hands-on alert triage and response decisions, visit my [SOC Analyst Portfolio](https://github.com/arleyalex1911/SOC-Analyst-Portfolio).
+[Executive brief](Ransomware-Executive-Briefing-Dec-2026.pdf) · [Telecom assessment](Telecommunications-2027-Outlook.pdf) · [Weekly update](Strategic-Threat-Intelligence-Weekly-01.pdf)
 
----
+</details>
 
-Independent public-source analysis · December 2026. AI assisted with research, drafting and formatting. The assessments use public evidence and propose checks for operators. They contain no private carrier telemetry or internal test results.
+## Related projects
+
+My [SOC investigation](https://github.com/arleyalex1911/SOC-Analyst-Portfolio) covers a simulated authentication alert. My [healthcare capstone](https://github.com/arleyalex1911/zero-trust-healthcare-security) explores how to limit network access while preserving clinical workflows.
+
+*December 2026 · Independent portfolio work based on public sources. AI assisted with research, drafting and editing. No private operator data was used.*

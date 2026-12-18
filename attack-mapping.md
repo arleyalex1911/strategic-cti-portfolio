@@ -1,4 +1,10 @@
-# Enterprise ATT&CK mapping
+# From threat reporting to SOC review
+
+I selected five behaviors from two advisories. The validation column shows what I would ask a defender to check. These are proposed checks for a team with access to local logs.
+
+For example, a new local account during a maintenance window may be legitimate. I would compare the account creation event with the approved work and the configuration history before escalating it.
+
+[Telecom advisory, S2](https://www.cisa.gov/sites/default/files/2025-08/CSA_COUNTERING_CHINA_STATE_ACTORS_COMPROMISE_OF_NETWORKS.pdf) · [SafePay advisory, S14](https://www.ic3.gov/CSA/2026/261020.pdf)
 
 | Evidence scope | Technique | Observable behavior | Defensive validation | Qualification |
 | --- | --- | --- | --- | --- |
@@ -8,10 +14,4 @@
 | Ransomware, S14 p. 6 | [T1486 Data Encrypted for Impact](https://attack.mitre.org/techniques/T1486/) | Files encrypted in SafePay incidents | Check endpoint and storage telemetry for widespread unexpected changes and correlate with service health | Validate using a benign exercise dataset |
 | Ransomware, S14 p. 6 | [T1490 Inhibit System Recovery](https://attack.mitre.org/techniques/T1490/) | Access to recovery mechanisms degraded or removed | Review backup audit events against tickets and confirm protected restore capability | Maintenance actions can look similar |
 
-Behavior evidence and ATT&CK definitions support the selected mappings. Defensive checks are proposed coverage validations. Historical observations and generic taxonomy do not establish actor presence in any particular network. Sources and limitations are in the [register](source-register.md).
-
----
-
-[Portfolio](README.md) · [Review the sources](source-register.md)
-
-*Independent public-source analysis. AI assisted with research, drafting and formatting.*
+[Portfolio](README.md) · [Source register](source-register.md) · [Telecom assessment](telecommunications.md)
