@@ -10,4 +10,8 @@
 
 Behavior evidence and ATT&CK definitions support the selected mappings. Defensive checks are proposed coverage validations. Historical observations and generic taxonomy do not establish actor presence in any particular network. Sources and limitations are in the [register](source-register.md).
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
+---
+
+[Portfolio](README.md) · [Review the sources](source-register.md)
+
+*Independent public-source analysis. AI assisted with research, drafting and formatting.*

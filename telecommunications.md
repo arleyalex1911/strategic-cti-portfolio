@@ -17,7 +17,6 @@ A phone network can keep carrying calls while an intruder quietly collects infor
 
 **Scope.** U.S. carrier operating context, with global threat evidence where relevant. Horizon is January–December 2027. Public-source baseline dated 14 December 2026. Operator-specific architecture, incidents and controls were outside the evidence base.
 
-**Provenance.** Revised from the earlier telecommunications Word assessment identified by the author as the reference version. The evidence register records the disposition of material claims. Author approved.
 <!-- page -->
 ## 1. How attackers reach the systems that run the network
 
@@ -104,6 +103,8 @@ A phone network can keep carrying calls while an intruder quietly collects infor
 
 **[S9] Senate Commerce Committee, February 2026.** Senator Cantwell’s request for an oversight hearing. [Open letter](https://www.commerce.senate.gov/wp-content/uploads/media/doc/26.02.03%20Cantwell%20to%20Cruz.pdf)
 
-**Author review.** Use the claim register to trace changes from the earlier Word assessment to this edition.
+---
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
+[Portfolio](README.md) · [Next · Weekly intelligence update](newsletter-01.md)
+
+*Independent public-source analysis. AI assisted with research, drafting and formatting.*

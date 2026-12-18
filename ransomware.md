@@ -19,4 +19,8 @@ A ransomware incident can leave a business with two problems. Systems may be unu
 
 **Sources** · [Check Point](https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/) · [Travelers p. 4](https://www.travelers.com/cyber-knowledge/cyber-threat-reports/q3-2026-cyber-threat-report.pdf#page=4) · [Flashpoint](https://flashpoint.io/blog/the-cyber-threat-landscape-2026-year-end-analysis/) · [Gunra](https://www.ic3.gov/CSA/2026/260810.pdf) · [SafePay](https://www.ic3.gov/CSA/2026/261020.pdf) · [Zscaler](https://ir.zscaler.com/news-releases/news-release-details/new-zscaler-report-reveals-ai-assisted-attackers-move-massive) · [DBIR](https://www.verizon.com/business/resources/T1c0/reports/2026-dbir-data-breach-investigations-report.pdf) · [Recovery guidance](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5)
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
+---
+
+[Portfolio](README.md) · [Next · 2027 telecom assessment](telecommunications.md)
+
+*Independent public-source analysis. AI assisted with research, drafting and formatting.*

@@ -1,12 +1,18 @@
-# Strategic Cyber Threat Intelligence Portfolio
+# Why I kept two ransomware estimates separate
 
-**Project card.** Public-source intelligence on telecom espionage and ransomware. Explore a 2027 carrier outlook, a one-page executive briefing and the first edition of a weekly intelligence newsletter.
+In the [executive brief](ransomware.md), I had to decide how much weight to give two different counts for Q3 2026.
 
-**Project page.** This portfolio examines two decisions facing security leaders: where a telecom operator should validate its defenses against state-linked espionage, and how an organization should prepare for ransomware and data extortion. Start with the one-page ransomware brief for a quick example of how I turn conflicting public counts into a business decision. Read the telecom assessment for a deeper example of how I weigh evidence and uncertainty. The newsletter shows how I turn those findings into a practical update for security and operations teams.
+| Tracker | Reported figure | Unit |
+| --- | ---: | --- |
+| Check Point (S10) | 2,830 | Leak-site victim claims |
+| Travelers (S11) | 2,882 | Leak-site postings |
 
-- [Telecommunications Threat Assessment](telecommunications.md) covers state-linked targeting, plausible business impacts and a 90-day response plan.
-- [Ransomware Executive Briefing](ransomware.md) interprets leak-site and breach data, then recommends actions for access security, exposure response and recovery.
-- [Strategic Threat Intelligence Weekly, Issue 01](newsletter-01.md) turns two findings into a short operating agenda.
-- [Evidence and methodology](methodology.md) explains how claims were verified and qualified.
+The figures differ by 52. The reports do not tell me which victims appear in both datasets. Adding the counts risks double counting. Averaging them would imply a common counting method that I could not establish.
 
-**Portfolio note.** Developed from the perspective of telecommunications operations, SOC triage and business risk. Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
+**My judgment.** I retained each count with its source and used comparisons within a single series to assess direction. I limited the forecast to public claims. The number of confirmed incidents remains uncertain.
+
+**Decision for leaders.** Test whether teams can restore a service and manage a potential data disclosure in the same exercise. A successful restore answers only the availability question.
+
+**What would change my assessment?** A sustained decline in a consistent reporting series, supported by independent incident reporting, would weaken the outlook for elevated claims.
+
+[Trace claims R01 and R06](source-register.md#claim-decisions) · [Portfolio](README.md)

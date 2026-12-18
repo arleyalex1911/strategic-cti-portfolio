@@ -1,13 +1,6 @@
 # Source and claim verification register
 
-Public sources were checked on 14 December 2026. The claim dispositions refer to material assertions in the supplied drafts. Confidence applies to the scope described in each row.
-
-## Inputs
-
-| Input | File | Review status | SHA-256 |
-| --- | --- | --- | --- |
-| I1 | Telecommunications Threat Intelligence Assessment - 2027 Outlook (Word).docx | Author-confirmed reference version, reviewed | dd992f961c2839e2b28f5057c1cb348b9f6ee6db0de0eb03d96aab25a3e93ec5 |
-| I2 | Ransomware and Cybercrime Trends - Executive Briefing.pdf | Received and reviewed | 80bff5f20aeed63ad019b888891d6086454e1f8842fa8d10d0a4e8bd842074a4 |
+Evidence review dated 14 December 2026. Source IDs identify the publications cited in the reports. The [claim decisions](#claim-decisions) explain the scope and confidence of each judgment. T denotes telecom and R denotes ransomware.
 
 ## Public sources
 
@@ -33,24 +26,27 @@ Public sources were checked on 14 December 2026. The claim dispositions refer to
 
 ## Claim decisions
 
-| Claim | Input location | Original claim | Sources | Disposition | Confidence | Verification decision |
-| --- | --- | --- | --- | --- | --- | --- |
-| T01 | Telecom §1 / judgment 1 | Actor activity through 2027 | S1, S2, S6, S7 | Qualified | Moderate | Likely continued targeting. Current access and carrier-specific outcomes unresolved. |
-| T02 | Telecom §3, Salt Typhoon | Targets, collection and overlapping names | S2, S7 | Qualified | High for documented collection | FBI naming retained. Omitted one-to-one alias implications and unnecessary identity details. |
-| T03 | Telecom §3, Volt Typhoon | Pre-positioning and five years of access | S5 | Verified with scope | High for agency assessment | Attributes intent to U.S. agencies and limits dwell time to some victims. |
-| T04 | Telecom §3–4 / judgment 2 | Silent Train, four zero-days and victim notifications | S6 | Qualified | Moderate | Primary vendor confirmed four campaigns and assessed one likely. Omitted notification count from assessment to avoid implying telecom-specific scale. |
-| T05 | Telecom §4 / judgments 2 and 4 | Main access vector and detection difficulty | S1, S2, S6 | Qualified | Moderate | Known weaknesses recur in reported cases. No future majority ranking or sector-wide monitoring claim. |
-| T06 | Telecom §3 and §5 / judgment 3 | Salt Typhoon disruption intent and future outage | S2, S5, S7 | Removed / narrowed | Low for outage scenario | Salt Typhoon disruption intent omitted. Volt Typhoon scenario is conditional. No categorical claim that outages have never occurred. |
-| T07 | Telecom §5 | Customer exposure and oversight | S7, S9 | Verified with scope | High for observed facts | Limits affected data to FBI description. Senate correspondence establishes a request only. |
-| T08 | Telecom judgment 5 | FCC reversal and voluntary model | S8 | Qualified | High for order | Verified a specific rescission and withdrawal. Removed sector-wide compliance and predicted effectiveness claims. |
-| T09 | Telecom §4 ATT&CK table | Provider pivot and persistence labels | S2, S17 | Corrected | High for retained mappings | T1199 is Initial Access for downstream victim. Selected T1136.001 for local account creation. Omitted broad ACL, port and SSH grouping. |
-| T10 | Telecom §5 and §7 | Business impacts and recommendations | S1, S2, S3, S5 | Retained as analysis | Moderate | No measured costs or tested control claims. Proposed operational measures and named evidence. |
-| R01 | Ransomware judgment 1 | Record volume and H1 persistence | S10, S11, S12 | Qualified | Moderate for forecast | Record within vendor series only. Forecast is limited to elevated public leak-site claims through June 2027. Actual incident volume remains uncertain. |
-| R02 | Ransomware judgment 2 | Top ten share 71% to 49% | S10 | Verified with scope | High for reported data | Q1 to Q3 in Check Point’s series. Brands and victim postings can be ambiguous. |
-| R03 | Ransomware judgment 3 | Data theft matters more than encryption | S13, S15 | Qualified | High for existence of both pathways | Removed universal ranking. Retained data exposure as a required response branch. |
-| R04 | Ransomware judgment 4 | Credentials and edge likeliest sector-wide entry | S14 | Qualified | High for advisory cases | SafePay cases support access priorities. Removed ecosystem ranking. |
-| R05 | Ransomware judgment 5 | 48%, 69% and $139,875 | S16 | Verified with scope | High for reported data | Added sample scope and n=400 for nonpayment series. No population-wide payment inference. |
-| R06 | Ransomware limits | Travelers 2,882 vs Check Point 2,830 | S10, S11 | Verified with scope | High for reported data | Kept each value with its tracker. No average or combined total. |
-| R07 | Ransomware source list | Unspecified Ransomnews 2026 tracker | — | Omitted | Unrated | No URL, dated snapshot, or unique claim attributable from supplied PDF. |
+| Claim | Claim reviewed | Sources | Disposition | Confidence | Verification decision |
+| --- | --- | --- | --- | --- | --- |
+| T01 | Actor activity through 2027 | S1, S2, S6, S7 | Qualified | Moderate | Likely continued targeting. Current access and carrier-specific outcomes unresolved. |
+| T02 | Targets, collection and overlapping names | S2, S7 | Qualified | High for documented collection | FBI naming retained. Omitted one-to-one alias implications and unnecessary identity details. |
+| T03 | Pre-positioning and five years of access | S5 | Verified with scope | High for agency assessment | Attributes intent to U.S. agencies and limits dwell time to some victims. |
+| T04 | Silent Train, four zero-days and victim notifications | S6 | Qualified | Moderate | Primary vendor confirmed four campaigns and assessed one likely. Omitted notification count from assessment to avoid implying telecom-specific scale. |
+| T05 | Main access vector and detection difficulty | S1, S2, S6 | Qualified | Moderate | Known weaknesses recur in reported cases. No future majority ranking or sector-wide monitoring claim. |
+| T06 | Salt Typhoon disruption intent and future outage | S2, S5, S7 | Removed / narrowed | Low for outage scenario | Salt Typhoon disruption intent omitted. Volt Typhoon scenario is conditional. No categorical claim that outages have never occurred. |
+| T07 | Customer exposure and oversight | S7, S9 | Verified with scope | High for observed facts | Limits affected data to FBI description. Senate correspondence establishes a request only. |
+| T08 | FCC reversal and voluntary model | S8 | Qualified | High for order | Verified a specific rescission and withdrawal. Removed sector-wide compliance and predicted effectiveness claims. |
+| T09 | Provider pivot and persistence labels | S2, S17 | Corrected | High for retained mappings | T1199 is Initial Access for downstream victim. Selected T1136.001 for local account creation. Omitted broad ACL, port and SSH grouping. |
+| T10 | Business impacts and recommendations | S1, S2, S3, S5 | Retained as analysis | Moderate | No measured costs or tested control claims. Proposed operational measures and named evidence. |
+| R01 | Record volume and H1 persistence | S10, S11, S12 | Qualified | Moderate for forecast | Record within vendor series only. Forecast is limited to elevated public leak-site claims through June 2027. Actual incident volume remains uncertain. |
+| R02 | Top ten share 71% to 49% | S10 | Verified with scope | High for reported data | Q1 to Q3 in Check Point’s series. Brands and victim postings can be ambiguous. |
+| R03 | Data theft matters more than encryption | S13, S15 | Qualified | High for existence of both pathways | Removed universal ranking. Retained data exposure as a required response branch. |
+| R04 | Credentials and edge likeliest sector-wide entry | S14 | Qualified | High for advisory cases | SafePay cases support access priorities. Removed ecosystem ranking. |
+| R05 | 48%, 69% and $139,875 | S16 | Verified with scope | High for reported data | Added sample scope and n=400 for nonpayment series. No population-wide payment inference. |
+| R06 | Travelers 2,882 vs Check Point 2,830 | S10, S11 | Verified with scope | High for reported data | Kept each value with its tracker. No average or combined total. |
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
+---
+
+[Portfolio](README.md) · [Explore the ATT&CK mapping](attack-mapping.md)
+
+*Independent public-source analysis. AI assisted with research, drafting and formatting.*

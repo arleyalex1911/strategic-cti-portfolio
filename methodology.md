@@ -1,13 +1,12 @@
 # Intelligence methodology and confidence framework
 
-**Intelligence requirements.** Assess how nation-state espionage could affect U.S. telecom providers during 2027 and what management actions the evidence supports. Brief decision makers on December 2026 ransomware reporting and the near-term preparedness priorities.
+**Intelligence requirements.** Assess how nation-state espionage could affect U.S. telecom providers during 2027 and what management actions the evidence supports. Brief decision makers on ransomware preparedness in December 2026 and the near-term preparedness priorities.
 
-1. Transcribe each material assertion and its cited source from the supplied drafts. Record the input section, time window, population, unit, and any analytic judgment.
+1. Define the claim, population, reporting window and unit of analysis. Identify which parts depend on an inference.
 2. Find the original publisher or an official copy. Compare the relevant passage with the proposed sentence. Treat reporting that repeats a joint release or tracks the same leak sites as potentially dependent.
 3. Preserve source-specific language for observed behavior. Distinguish the past observation, likelihood of a future outcome, and confidence in the inference. Identify plausible alternatives and what evidence would change the judgment.
 4. Record a disposition and evidence locator in the [claim register](source-register.md). Unsupported rankings, numerical estimates, and generalizations require qualification or omission. Maintain separate identifiers for sources and claims.
 5. Translate judgments into decisions and assign a timeframe and evidence for each proposed action. Review on material advisories, comparable source updates, internal telemetry findings or exercises.
-6. Author review checks attribution, denominators, publication dates, disclosure and permission before external use. Record author approval before release.
 
 | Term | How it is used |
 | --- | --- |
@@ -19,6 +18,8 @@
 
 Confidence is qualitative and describes evidence and reasoning. It is distinct from likelihood. A statement about what a publisher counted can have high confidence even when the count is a poor estimate of actual incidence.
 
-**Provenance.** The author identified the earlier telecommunications Word assessment as the reference version. That document and the supplied ransomware PDF were reopened and reviewed. The documents contain historical public evidence, analysis and proposed measures. The portfolio contains no operator telemetry or demonstrated control tests.
+---
 
-Independent public-source portfolio work. AI assisted with research, drafting and formatting. Author approved. No employer endorsement.
+[Portfolio](README.md) · [Review the sources](source-register.md)
+
+*Independent public-source analysis. AI assisted with research, drafting and formatting.*
