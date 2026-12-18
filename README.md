@@ -2,9 +2,9 @@
 
 I use public reporting to help security leaders decide where to invest, what to test and when to reassess a threat. This collection covers ransomware preparedness and espionage risk for U.S. telecommunications providers.
 
-**[Start with the one-page executive brief](Ransomware-Executive-Briefing-Dec-2026.pdf)** · [2027 telecom outlook](telecommunications.md) · [Weekly intelligence update](newsletter-01.md)
+**[Executive Brief](Ransomware-Executive-Briefing-Dec-2026.pdf) · [2027 Telecom Threat Assessment](telecommunications.md) · [Weekly Intelligence Update](newsletter-01.md)**
 
-## Three audiences, three decisions
+## Featured Intelligence Products
 
 ### 01 · What should executives fund this month?
 
